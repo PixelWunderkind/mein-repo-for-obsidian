@@ -90,7 +90,7 @@ Analysiere automatisch Thema, Genre, Stimmung und Bildwelt aus meinem Input und 
 
 ---
 ---
-[[Song-Projekte/American Rapp/00_Rapp_Prompts|Back: Master-Index]]
+[[00_Rapp_Prompts|Back: Master-Index]]
 ---
 ---
 

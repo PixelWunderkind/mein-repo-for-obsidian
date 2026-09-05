@@ -26,4 +26,4 @@ Passend zu deinem Interesse an Hard Rock/Emo-Trap-Elementen:
 [[3-Fertige_Rapp_Song_Generierungs-Prompts|Next: Song-Generierung]]
 
 - ---
-[[Song-Projekte/American Rapp/3-Fertige_Rapp_Song_Generierungs-Prompts|Next: Fertige Generierungs-Prompts]]
+[[3-Fertige_Rapp_Song_Generierungs-Prompts|Next: Fertige Generierungs-Prompts]]
