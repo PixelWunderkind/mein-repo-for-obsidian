@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Musik/Music Genres.md",
+                "file": "📓  Gemini Notebook/Gemini Notebook – Freigabe eines Plan Builders.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Music Genres"
-            }
-          },
-          {
-            "id": "45f4616e1b68a979",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚡ Hermes Installation auf Hostinger/⚡ Hermes-Agent  Install – Pixel Edition.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "⚡ Hermes-Agent  Install – Pixel Edition"
+              "title": "Gemini Notebook – Freigabe eines Plan Builders"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -173,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "⚡ Hermes Installation auf Hostinger/⚡ Hermes-Agent  Install – Pixel Edition.md",
+                "file": "📓  Gemini Notebook/Gemini Notebook – Freigabe eines Plan Builders.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -200,44 +185,44 @@
       "bases:Neue Base erstellen": false
     }
   },
-  "active": "45f4616e1b68a979",
+  "active": "e99873d685d582c2",
   "lastOpenFiles": [
+    "📓  Gemini Notebook/Anleitung für den Plan Builder.md",
+    "📓  Gemini Notebook/Gemini Notebook – Freigabe eines Plan Builders.md",
+    "Google Drive/📄 Google Drive Dokument freigeben.md",
+    "📓  Gemini Notebook",
+    "Google Drive/📂 Mehrere `.md` + PDF als EIN gemeinsames Paket darstellen.md",
+    "LibreOffice/Wiederherstellung-„Neues Textdokument“ im Rechtsklick‑Menü.md",
+    "Google Drive",
+    "LibreOffice.md",
+    "LibreOffice",
+    "Markdown-Dateien/⚡ Prompt zur Prüfung & YAML‑Reparatur einer Markdown‑Datei.md",
+    "Willkommen mit den Tastenkomienationen.md",
+    "Musik/Music Genres.md",
+    "⚡ Hermes Installation auf Hostinger/⚡ Hermes-Agent  Install – Pixel Edition.md",
+    "file:C:/Users/aschm/Downloads/Evidence-Based Study Guide.md",
     "⚡ Claude Desktop App via Bifrost Gateway Setup/⭐️Start‑Skripte für Gateways (.bat).md",
     "⚡ Claude Desktop App via Bifrost Gateway Setup/⭐️Start-Bifrost Button bauen.md",
     "⚡ Claude Desktop App via Bifrost Gateway Setup/⭐️Bifrost Gateway einrichten.md",
     "Tipps Tools free to use.md",
-    "Musik/Music Genres.md",
     "Musik/Audacity‑Loopback‑Aufnahme am PC.md",
-    "Willkommen mit den Tastenkomienationen.md",
     "Musik",
     "Audacity‑Loopback‑Aufnahme über Lautsprecher.md",
     "⚡️ Zugriff auf Claude Fable 5 über GitLab Ultimate.md",
     "⚡️ Ein Projekt-Ordner auf Github pushen.md",
     "👉 Hosting on Vercel/Free Hosting on Vercel.md",
     "Health-Protocol-Supplements/Lithium Lösung.md",
-    "Markdown-Dateien/⚡ Prompt zur Prüfung & YAML‑Reparatur einer Markdown‑Datei.md",
     "Skills bauen/Skill Free LLM API – Installation & Setup (Opt. für Hermes).md",
     "Open_Design/Neuen Token erstellen in Github.md",
     "Skills bauen/API‑Keys für Free LLM API hinzufügen.md",
     "Skills bauen/Trigger Skills bauen.md",
     "Skills bauen/⭐So bekommst du den Skill in die Claude Desktop-App.md",
-    "Video-Generation/_Chrome-Netzwerkoptimierung.md",
-    "⚡ Hermes Installation auf Hostinger/⚡ Hermes-Agent  Install – Pixel Edition.md",
-    "Full-Stack-Websites-Projekte/⭐Website-Code-Scanner.md",
-    "Full-Stack-Websites-Projekte/⭐Skills planning‑with‑files - für OpenCode-Projekte.md",
-    "Full-Stack-Websites-Projekte/9-Webdesign-Typen.md",
-    "Full-Stack-Websites-Projekte/⭐Root-Verzeichnis.md",
     "👉 Hosting on Vercel",
-    "⚡️ OpenDesign – BYOK Setup Guide/⚡️OpenCode Einstellungen.md",
-    "⚡️ OpenDesign – BYOK Setup Guide/⚡️ OpenDesign – mit Opencode verknüpfen.md",
     "⚡️ OpenDesign – BYOK Setup Guide",
     "Markdown-Dateien",
     "🎼Song-Projekte/Suno Broadway Optimizer Skill",
     "⚡️Erstellung des lokalen Free API Key-Dashboards",
     "⚡ Claude Desktop App via Bifrost Gateway Setup",
-    "_Organisatorisches/⚡ Claude Desktop via Bifrost Gateway Setup",
-    "Open_Design",
-    "⚡ Hermes Installation auf Hostinger",
     "Unbenannt.canvas",
     "Unbenannt 1.canvas"
   ]
